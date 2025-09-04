@@ -1,0 +1,16 @@
+version: "3.8"
+services:
+  anythingllm:
+    image: mintplexlabs/anythingllm:latest
+    container_name: anything-llm
+    ports:
+      - "3001:3001"
+    environment:
+      # troque por um segredo forte:
+      JWT_SECRET: "mude-este-segredo-123"
+      # pasta de persistência dentro do container
+      STORAGE_DIR: /app/server/storage
+    volumes:
+      # persistência no host (altere o caminho se quiser)
+      - ./storage:/app/server/storage
+    restart: unless-stopped
