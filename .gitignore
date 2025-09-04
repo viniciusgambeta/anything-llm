@@ -1,12 +1,22 @@
-v-env
+# Segredos/variáveis
 .env
-!.env.example
+*.env
+server/.env
+web/.env
 
-node_modules
-__pycache__
-v-env
-.DS_Store
-aws_cf_deploy_anything_llm.json
-yarn.lock
-*.bak
-.idea
+# Persistência local
+storage/
+server/storage/
+data/
+
+# Dependências e builds
+node_modules/
+.cache/
+dist/
+build/
+.next/
+
+# Logs e docker
+*.log
+*.pid
+docker-data/
